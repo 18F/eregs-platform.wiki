@@ -10,6 +10,8 @@ eRegulations is an open-source platform for making regulations easier to find, r
 ### Notice & Comment
 eRegulations Notice & Comment is a feature that allows the public to comment on Notices of Proposed Rulemaking in a structured and more precise way. This makes it easier for commenters to respond to specific issues in the rule — down to the paragraph level — and allows agencies to efficiently sort and organize those comments. 
 
+- [N&C research home](https://github.com/eregs/notice-and-comment/wiki)
+
 **Phase 1: Generative research**
 _What do our users need? What are we going to build?_
 - [Original research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-1:-Original-Research-Plan)
