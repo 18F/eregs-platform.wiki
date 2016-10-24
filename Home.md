@@ -25,6 +25,7 @@ _Does the tool we are building work for our users?_
 **Phase 3: Success?**
 _Will commenters use the tool during the open comment period?_ 
 - [Comment period research plan](https://github.com/eregs/notice-and-comment/wiki/PHASE-3:-Comment-Period-Research-Plan)
+- [Findings](https://github.com/18F/epa-notice/wiki/PHASE-3:-Findings)
 
 Or, you can view the live Notice & Comment site at https://epa-notice.usa.gov/. 
 
