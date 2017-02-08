@@ -32,6 +32,10 @@ Or, you can view the live Notice & Comment site at https://epa-notice.usa.gov/.
 
 ## Agency instances
 
+### CFPB eRegs
+
+You can view the live CFPB site at http://www.consumerfinance.gov/eregulations/.
+
 ###  ATF eRegs research documents:
 - [ATF research home](https://github.com/18F/atf-eregs/wiki)
 - [ATF regulatory environment research plan](https://github.com/18F/atf-eregs/wiki/Research-plan)
@@ -40,6 +44,6 @@ Or, you can view the live Notice & Comment site at https://epa-notice.usa.gov/.
 
 Or, you can view the live ATF site at https://atf-eregs.18f.gov/.
 
-### CFPB eRegs
+### OMB "eRegs"
 
-You can view the live CFPB site at http://www.consumerfinance.gov/eregulations/.
+More to come soon: https://github.com/18F/omb-eregs/wiki
