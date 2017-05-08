@@ -44,6 +44,6 @@ You can view the live CFPB site at http://www.consumerfinance.gov/eregulations/.
 
 Or, you can view the live ATF site at https://atf-eregs.18f.gov/.
 
-### OMB "eRegs"
+### OMB Policy Library
 
 More to come soon: https://github.com/18F/omb-eregs/wiki
